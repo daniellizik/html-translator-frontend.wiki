@@ -1,6 +1,9 @@
 - faster querying (priority)
 - live update for iframe preview
-- save individual clauses as templates
+- search text by parent node parameters
+- add, remove, modify attributes to element
+- save individual clauses as templates to user account
+- save html documents to user account
 - click on html nodes to construct queries declaratively
-- ass edit many documents with a single clause group via api
+- mass edit many documents with a single clause group via api
 - pretty print multi-line text in html viewer
