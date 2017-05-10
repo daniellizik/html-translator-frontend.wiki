@@ -1,0 +1,6 @@
+- faster querying (priority)
+- live update for iframe preview
+- save individual clauses as templates
+- click on html nodes to construct queries declaratively
+- ass edit many documents with a single clause group via api
+- pretty print multi-line text in html viewer
