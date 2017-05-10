@@ -10,3 +10,4 @@
 - pretty print multi-line text in html viewer
 - micro animations
 - layout changer (a la codepen)
+- tiered features + pricing plans (stripe, payment page, ecommerce backend)
