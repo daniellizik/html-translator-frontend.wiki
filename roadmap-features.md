@@ -8,3 +8,4 @@
 - mass edit many documents with a single clause group via api
 - pretty print multi-line text in html viewer
 - micro animations
+- layout changer (a la codepen)
