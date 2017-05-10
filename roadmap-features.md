@@ -7,3 +7,4 @@
 - click on html nodes to construct queries declaratively
 - mass edit many documents with a single clause group via api
 - pretty print multi-line text in html viewer
+- micro animations
