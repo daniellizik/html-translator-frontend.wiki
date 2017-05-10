@@ -1,5 +1,6 @@
 - faster querying (priority)
 - live update for iframe preview
+- internationalization, abstract out copy
 - search text by parent node parameters
 - add, remove, modify attributes to element
 - save individual clauses as templates to user account
